@@ -13,7 +13,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Brand & Nash, What Could Possibly Go Wrong?: A Tale of Expectations and Exceptions](https://www.youtube.com/watch?v=GC4cp4U2f2E) | C++, error handling |
 | [Stephen Dewhurst, Modern C++ Interfaces](https://www.youtube.com/watch?v=PFdWqa68LmA) | C++ |
 | [Greg Law Debugging Linux C++](https://www.youtube.com/watch?v=V1t6faOKjuQ) | C++, debugging, Linux |
-| [C++11 threads, affinity and hyperthreading](https://eli.thegreenplace.net/2016/c11-threads-affinity-and-hyperthreading/) | C++, processor hardware |
+| [C++11 threads, affinity and hyperthreading](https://eli.thegreenplace.net/2016/c11-threads-affinity-and-hyperthreading/) | C++, hyper-threading |
 | [Numbers Everyone Should Know](http://highscalability.com/numbers-everyone-should-know) | performance |
 | [TLS performance overhead and cost on GNU/Linux](http://david-grs.github.io/tls_performance_overhead_cost_linux/) | C++, performance, Linux |
 | [The cost of dynamic (virtual calls) vs. static (CRTP) dispatch in C++](https://eli.thegreenplace.net/2013/12/05/the-cost-of-dynamic-virtual-calls-vs-static-crtp-dispatch-in-c) | C++, performance |
