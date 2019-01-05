@@ -1,0 +1,34 @@
+
+# Awesome Talks and Blogs
+
+A collection of videos and articles that I've found useful and interesting. 
+
+- [Andrzej's C++ blog](https://akrzemi1.wordpress.com/)
+- [Concurrency Freaks](http://concurrencyfreaks.blogspot.com/)
+- [Preshing on Programming](https://preshing.com/)
+
+| Link      | Tags |
+| ----------- | ----------- |
+| [Andrei Alexandrescu, Expect the Expected](https://www.youtube.com/watch?v=PH4WBuE1BHI) | C++, error handling |
+| [Brand & Nash, What Could Possibly Go Wrong?: A Tale of Expectations and Exceptions](https://www.youtube.com/watch?v=GC4cp4U2f2E) | C++, error handling |
+| [Stephen Dewhurst, Modern C++ Interfaces](https://www.youtube.com/watch?v=PFdWqa68LmA) | C++ |
+| [Greg Law Debugging Linux C++](https://www.youtube.com/watch?v=V1t6faOKjuQ) | C++, debugging, Linux |
+| [C++11 threads, affinity and hyperthreading](https://eli.thegreenplace.net/2016/c11-threads-affinity-and-hyperthreading/) | C++, processor hardware |
+| [Numbers Everyone Should Know](http://highscalability.com/numbers-everyone-should-know) | performance |
+| [TLS performance overhead and cost on GNU/Linux](http://david-grs.github.io/tls_performance_overhead_cost_linux/) | C++, performance, Linux |
+| [The cost of dynamic (virtual calls) vs. static (CRTP) dispatch in C++](https://eli.thegreenplace.net/2013/12/05/the-cost-of-dynamic-virtual-calls-vs-static-crtp-dispatch-in-c) | C++, performance |
+| [Notes on VTable ABI layout](https://ww2.ii.uj.edu.pl/~kapela/pn/cpp_vtable.html) | C++ |
+| [Joshua Liebow-Feeser, Move fast and don't break things: High-performance networking in Rust](https://www.youtube.com/watch?v=UfMOOxOGCmA&list=PLgC1L0fKd7UlpVTHVfLYVtudVx8CzbSxW&index=15&t=0s) | Rust, networking |
+| [Dynamic linker tricks: Using LD_PRELOAD to cheat, inject features and investigate programs](https://rafalcieslak.wordpress.com/2013/04/02/dynamic-linker-tricks-using-ld_preload-to-cheat-inject-features-and-investigate-programs/) | Linux, compiler |
+| [Memory Allocators 101 - Write a simple memory allocator](https://arjunsreedharan.org/post/148675821737/memory-allocators-101-write-a-simple-memory) | memory allocation |
+| [A Tale of Two Mallocs: On Android libc Allocators – Part 2 – jemalloc](https://blog.nsogroup.com/a-tale-of-two-mallocs-on-android-libc-allocators-part-2-jemalloc/) | memory allocation |
+| [Lock-Free Data Structures](http://www.drdobbs.com/lock-free-data-structures/184401865) | atomics, lock-free |
+| [Lock-Free Data Structures With Hazard Pointers](http://www.drdobbs.com/lock-free-data-structures-with-hazard-po/184401890) | atomics, lock-free |
+| [Pedro Ramalhete, How to make your data structures wait-free for reads](https://www.youtube.com/watch?v=FtaD0maxwec) | atomics, lock-free |
+| [Fedor Pikus, The speed of concurrency (is lock-free faster?)](https://www.youtube.com/watch?v=9hJkWwHDDxs&feature=youtu.be) | atomics, lock-free |
+| [Herb Sutter, Atomic Weapons](https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2) | atomics, memory order |
+| [Atomics and Memory Ordering](https://vorner.github.io/2018/03/25/Atomics.html) | atomics, memory order |
+| [Memory Consistency Models: A Tutorial](https://homes.cs.washington.edu/~bornholt/post/memory-models.html) | memory order |
+| [GCC Atomic Sync](https://gcc.gnu.org/wiki/Atomic/GCCMM/AtomicSync) | memory order |
+| [Cache Coherency Primer](https://fgiesen.wordpress.com/2014/07/07/cache-coherency/) |cache coherence |
+| [MESI](https://en.m.wikipedia.org/wiki/MESI_protocol) | cache coherence |
