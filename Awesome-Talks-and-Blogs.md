@@ -32,4 +32,4 @@ A collection of videos and articles that I've found useful and interesting.
 | [GCC Atomic Sync](https://gcc.gnu.org/wiki/Atomic/GCCMM/AtomicSync) | memory order |
 | [Cache Coherency Primer](https://fgiesen.wordpress.com/2014/07/07/cache-coherency/) |cache coherence |
 | [MESI](https://en.m.wikipedia.org/wiki/MESI_protocol) | cache coherence |
-| [What Every Programmer Should Know About Computer Memory](https://lwn.net/Articles/250967/) | cache, memory |
+| [What every programmer should know about memory](https://lwn.net/Articles/250967/) | cache, memory |
