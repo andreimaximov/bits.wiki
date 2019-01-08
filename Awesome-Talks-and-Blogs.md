@@ -11,6 +11,7 @@ A collection of videos and articles that I've found useful and interesting.
 | ----------- | ----------- |
 | [Andrei Alexandrescu, Expect the Expected](https://www.youtube.com/watch?v=PH4WBuE1BHI) | C++, error handling |
 | [Brand & Nash, What Could Possibly Go Wrong?: A Tale of Expectations and Exceptions](https://www.youtube.com/watch?v=GC4cp4U2f2E) | C++, error handling |
+| [Herb Sutter, Leak-Freedom in C++... By Default](https://www.youtube.com/watch?v=JfmTagWcqoE) | C++, memory management |
 | [Stephen Dewhurst, Modern C++ Interfaces](https://www.youtube.com/watch?v=PFdWqa68LmA) | C++ |
 | [Greg Law Debugging Linux C++](https://www.youtube.com/watch?v=V1t6faOKjuQ) | C++, debugging, Linux |
 | [C++11 threads, affinity and hyperthreading](https://eli.thegreenplace.net/2016/c11-threads-affinity-and-hyperthreading/) | C++, hyper-threading |
