@@ -19,7 +19,6 @@ A collection of videos and articles that I've found useful and interesting.
 | [TLS performance overhead and cost on GNU/Linux](http://david-grs.github.io/tls_performance_overhead_cost_linux/) | C++, performance, Linux |
 | [The cost of dynamic (virtual calls) vs. static (CRTP) dispatch in C++](https://eli.thegreenplace.net/2013/12/05/the-cost-of-dynamic-virtual-calls-vs-static-crtp-dispatch-in-c) | C++, performance |
 | [Notes on VTable ABI layout](https://ww2.ii.uj.edu.pl/~kapela/pn/cpp_vtable.html) | C++ |
-| [Joshua Liebow-Feeser, Move fast and don't break things: High-performance networking in Rust](https://www.youtube.com/watch?v=UfMOOxOGCmA&list=PLgC1L0fKd7UlpVTHVfLYVtudVx8CzbSxW&index=15&t=0s) | Rust, networking |
 | [Dynamic linker tricks: Using LD_PRELOAD to cheat, inject features and investigate programs](https://rafalcieslak.wordpress.com/2013/04/02/dynamic-linker-tricks-using-ld_preload-to-cheat-inject-features-and-investigate-programs/) | Linux, compiler |
 | [Memory Allocators 101 - Write a simple memory allocator](https://arjunsreedharan.org/post/148675821737/memory-allocators-101-write-a-simple-memory) | memory allocation |
 | [A Tale of Two Mallocs: On Android libc Allocators – Part 2 – jemalloc](https://blog.nsogroup.com/a-tale-of-two-mallocs-on-android-libc-allocators-part-2-jemalloc/) | memory allocation |
@@ -34,3 +33,6 @@ A collection of videos and articles that I've found useful and interesting.
 | [Cache Coherency Primer](https://fgiesen.wordpress.com/2014/07/07/cache-coherency/) |cache coherence |
 | [MESI](https://en.m.wikipedia.org/wiki/MESI_protocol) | cache coherence |
 | [What every programmer should know about memory](https://lwn.net/Articles/250967/) | cache, memory |
+| [Joshua Liebow-Feeser, Move fast and don't break things: High-performance networking in Rust](https://www.youtube.com/watch?v=UfMOOxOGCmA&list=PLgC1L0fKd7UlpVTHVfLYVtudVx8CzbSxW&index=15&t=0s) | networking, Rust |
+| [Path of a Packet in the Linux Kernel Stack](https://www.cs.dartmouth.edu/~sergey/netreads/path-of-packet/Network_stack.pdf) | networking, Linux |
+| [Queueing in the Linux Network Stack](https://www.coverfire.com/articles/queueing-in-the-linux-network-stack/) | networking, Linux |
