@@ -37,5 +37,5 @@ A collection of videos and articles that I've found useful and interesting.
 | [Joshua Liebow-Feeser, Move fast and don't break things: High-performance networking in Rust](https://www.youtube.com/watch?v=UfMOOxOGCmA&list=PLgC1L0fKd7UlpVTHVfLYVtudVx8CzbSxW&index=15&t=0s) | networking, Rust |
 | [Path of a Packet in the Linux Kernel Stack](https://www.cs.dartmouth.edu/~sergey/netreads/path-of-packet/Network_stack.pdf) | networking, Linux |
 | [Queueing in the Linux Network Stack](https://www.coverfire.com/articles/queueing-in-the-linux-network-stack/) | networking, Linux |
-| [Strong Consistency Models](https://aphyr.com/posts/313-strong-consistency-models) | Consistency, Distributed Systems |
-| [Consistency Models Map](https://jepsen.io/consistency) | Consistency, Distributed Systems |
+| [Strong Consistency Models](https://aphyr.com/posts/313-strong-consistency-models) | consistency, distributed systems |
+| [Consistency Models Map](https://jepsen.io/consistency) | consistency, distributed systems |
