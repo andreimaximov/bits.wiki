@@ -38,4 +38,4 @@ A collection of videos and articles that I've found useful and interesting.
 | [Path of a Packet in the Linux Kernel Stack](https://www.cs.dartmouth.edu/~sergey/netreads/path-of-packet/Network_stack.pdf) | networking, Linux |
 | [Queueing in the Linux Network Stack](https://www.coverfire.com/articles/queueing-in-the-linux-network-stack/) | networking, Linux |
 | [Strong Consistency Models](https://aphyr.com/posts/313-strong-consistency-models) | consistency, distributed systems |
-| [Consistency Models Map](https://jepsen.io/consistency) | consistency, distributed systems |
+| [Consistency Models](https://jepsen.io/consistency) | consistency, distributed systems |
