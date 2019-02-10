@@ -34,9 +34,10 @@ A collection of videos and articles that I've found useful and interesting.
 | [Cache Coherency Primer](https://fgiesen.wordpress.com/2014/07/07/cache-coherency/) |cache coherence |
 | [MESI](https://en.m.wikipedia.org/wiki/MESI_protocol) | cache coherence |
 | [What every programmer should know about memory](https://lwn.net/Articles/250967/) | cache, memory |
+| [Asynchronous I/O and event notification on linux](http://davmac.org/davpage/linux/async-io.html) | Linux, async IO |
 | [Tokio internals: Understanding Rust's asynchronous I/O framework from the bottom up](https://cafbit.com/post/tokio_internals/) | Rust, async IO |
 | [Joshua Liebow-Feeser, Move fast and don't break things: High-performance networking in Rust](https://www.youtube.com/watch?v=UfMOOxOGCmA&list=PLgC1L0fKd7UlpVTHVfLYVtudVx8CzbSxW&index=15&t=0s) | Rust, networking |
-| [Path of a Packet in the Linux Kernel Stack](https://www.cs.dartmouth.edu/~sergey/netreads/path-of-packet/Network_stack.pdf) | networking, Linux |
-| [Queueing in the Linux Network Stack](https://www.coverfire.com/articles/queueing-in-the-linux-network-stack/) | networking, Linux |
+| [Path of a Packet in the Linux Kernel Stack](https://www.cs.dartmouth.edu/~sergey/netreads/path-of-packet/Network_stack.pdf) | Linux, networking |
+| [Queueing in the Linux Network Stack](https://www.coverfire.com/articles/queueing-in-the-linux-network-stack/) | Linux, networking |
 | [Strong Consistency Models](https://aphyr.com/posts/313-strong-consistency-models) | consistency, distributed systems |
 | [Consistency Models](https://jepsen.io/consistency) | consistency, distributed systems |
