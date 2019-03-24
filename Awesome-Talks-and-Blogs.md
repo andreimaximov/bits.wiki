@@ -18,6 +18,9 @@ A collection of videos and articles that I've found useful and interesting.
 | [Numbers Everyone Should Know](http://highscalability.com/numbers-everyone-should-know) | performance |
 | [TLS performance overhead and cost on GNU/Linux](http://david-grs.github.io/tls_performance_overhead_cost_linux/) | C++, performance, Linux |
 | [The cost of dynamic (virtual calls) vs. static (CRTP) dispatch in C++](https://eli.thegreenplace.net/2013/12/05/the-cost-of-dynamic-virtual-calls-vs-static-crtp-dispatch-in-c) | C++, performance |
+| [Chandler Carruth, Efficiency with Algorithms, Performance with Data Structures](https://www.youtube.com/watch?v=fHNmRkzxHWs) | C++, performance |
+| [Chandler Carruth, High Performance Code 201: Hybrid Data Structures](https://www.youtube.com/watch?v=vElZc6zSIXM) | C++, performance |
+| [Chandler Carruth, Going Nowhere Faster](https://www.youtube.com/watch?v=2EWejmkKlxs) | C++, performance |
 | [Notes on VTable ABI layout](https://ww2.ii.uj.edu.pl/~kapela/pn/cpp_vtable.html) | C++ |
 | [Dynamic linker tricks: Using LD_PRELOAD to cheat, inject features and investigate programs](https://rafalcieslak.wordpress.com/2013/04/02/dynamic-linker-tricks-using-ld_preload-to-cheat-inject-features-and-investigate-programs/) | Linux, compiler |
 | [Memory Allocators 101 - Write a simple memory allocator](https://arjunsreedharan.org/post/148675821737/memory-allocators-101-write-a-simple-memory) | memory allocation |
