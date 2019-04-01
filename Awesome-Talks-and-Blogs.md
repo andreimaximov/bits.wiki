@@ -31,7 +31,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Fedor Pikus, The speed of concurrency (is lock-free faster?)](https://www.youtube.com/watch?v=9hJkWwHDDxs&feature=youtu.be) | atomics, lock-free |
 | [Herb Sutter, Atomic Weapons](https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2) | atomics, memory order |
 | [Atomics and Memory Ordering](https://vorner.github.io/2018/03/25/Atomics.html) | atomics, memory order |
-| [Memory Consistency Models: A Tutorial](https://homes.cs.washington.edu/~bornholt/post/memory-models.html) | memory order |
+| [Memory Consistency Models: A Tutorial](https://homes.cs.washington.edu/~bornholt/post/memory-models.html) | atomics, memory order |
 | [Double-Checked Locking is Fixed In C++11](https://preshing.com/20130930/double-checked-locking-is-fixed-in-cpp11/) | atomics, memory-order |
 | [GCC Atomic Sync](https://gcc.gnu.org/wiki/Atomic/GCCMM/AtomicSync) | atomics, memory order |
 | [Cache Coherency Primer](https://fgiesen.wordpress.com/2014/07/07/cache-coherency/) |cache coherence |
