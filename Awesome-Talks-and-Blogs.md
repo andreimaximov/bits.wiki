@@ -33,7 +33,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Atomics and Memory Ordering](https://vorner.github.io/2018/03/25/Atomics.html) | atomics, memory order |
 | [Memory Consistency Models: A Tutorial](https://homes.cs.washington.edu/~bornholt/post/memory-models.html) | memory order |
 | [Double-Checked Locking is Fixed In C++11](https://preshing.com/20130930/double-checked-locking-is-fixed-in-cpp11/) | atomics, memory-order |
-| [GCC Atomic Sync](https://gcc.gnu.org/wiki/Atomic/GCCMM/AtomicSync) | memory order |
+| [GCC Atomic Sync](https://gcc.gnu.org/wiki/Atomic/GCCMM/AtomicSync) | atomics, memory order |
 | [Cache Coherency Primer](https://fgiesen.wordpress.com/2014/07/07/cache-coherency/) |cache coherence |
 | [MESI](https://en.m.wikipedia.org/wiki/MESI_protocol) | cache coherence |
 | [CPU Cache Flushing Fallacy](https://mechanical-sympathy.blogspot.com/2013/02/cpu-cache-flushing-fallacy.html) | cache coherence |
