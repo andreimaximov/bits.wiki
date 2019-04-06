@@ -29,6 +29,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Lock-Free Data Structures With Hazard Pointers](http://www.drdobbs.com/lock-free-data-structures-with-hazard-po/184401890) | atomics, lock-free |
 | [Pedro Ramalhete, How to make your data structures wait-free for reads](https://www.youtube.com/watch?v=FtaD0maxwec) | atomics, lock-free |
 | [Fedor Pikus, The speed of concurrency (is lock-free faster?)](https://www.youtube.com/watch?v=9hJkWwHDDxs&feature=youtu.be) | atomics, lock-free |
+| [Lock-free stack: visibility issue when checking hazard pointers during pop()?](https://stackoverflow.com/questions/41292524/lock-free-stack-visibility-issue-when-checking-hazard-pointers-during-pop) | atomics, lock-free |
 | [Herb Sutter, Atomic Weapons](https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2) | atomics, memory order |
 | [Atomics and Memory Ordering](https://vorner.github.io/2018/03/25/Atomics.html) | atomics, memory order |
 | [Memory Consistency Models: A Tutorial](https://homes.cs.washington.edu/~bornholt/post/memory-models.html) | atomics, memory order |
