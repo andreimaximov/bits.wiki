@@ -45,5 +45,6 @@ A collection of videos and articles that I've found useful and interesting.
 | [Path of a Packet in the Linux Kernel Stack](https://www.cs.dartmouth.edu/~sergey/netreads/path-of-packet/Network_stack.pdf) | Linux, networking |
 | [Queueing in the Linux Network Stack](https://www.coverfire.com/articles/queueing-in-the-linux-network-stack/) | Linux, networking |
 | [How SKB Socket Accounting Works](http://vger.kernel.org/~davem/skb_sk.html) | Linux, networking |
+| [Scaling in the Linux Networking Stack](https://www.kernel.org/doc/Documentation/networking/scaling.txt) | Linux, networking |
 | [Strong Consistency Models](https://aphyr.com/posts/313-strong-consistency-models) | consistency, distributed systems |
 | [Consistency Models](https://jepsen.io/consistency) | consistency, distributed systems |
