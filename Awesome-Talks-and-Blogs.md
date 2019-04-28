@@ -26,6 +26,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Dynamic linker tricks: Using LD_PRELOAD to cheat, inject features and investigate programs](https://rafalcieslak.wordpress.com/2013/04/02/dynamic-linker-tricks-using-ld_preload-to-cheat-inject-features-and-investigate-programs/) | Linux, compiler |
 | [PLT and GOT - the key to code sharing and dynamic libraries](https://www.technovelty.org/linux/plt-and-got-the-key-to-code-sharing-and-dynamic-libraries.html) | Linux, compiler |
 | [Matt Godbolt , The Bits Between the Bits: How We Get to main()](https://www.youtube.com/watch?v=dOfucXtyEsU&feature=youtu.be) | Linux, compiler |
+| [How The Kernel Manages Your Memory](https://manybutfinite.com/post/how-the-kernel-manages-your-memory/) | Linux, kernel |
 | [Page Cache, the Affair Between Memory and Files](https://manybutfinite.com/post/page-cache-the-affair-between-memory-and-files/) | Linux, kernel |
 | [Memory Allocators 101 - Write a simple memory allocator](https://arjunsreedharan.org/post/148675821737/memory-allocators-101-write-a-simple-memory) | memory allocation |
 | [A Tale of Two Mallocs: On Android libc Allocators – Part 2 – jemalloc](https://blog.nsogroup.com/a-tale-of-two-mallocs-on-android-libc-allocators-part-2-jemalloc/) | memory allocation |
