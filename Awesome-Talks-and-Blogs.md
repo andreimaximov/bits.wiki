@@ -24,6 +24,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Notes on VTable ABI layout](https://ww2.ii.uj.edu.pl/~kapela/pn/cpp_vtable.html) | C++ |
 | [Dynamic linker tricks: Using LD_PRELOAD to cheat, inject features and investigate programs](https://rafalcieslak.wordpress.com/2013/04/02/dynamic-linker-tricks-using-ld_preload-to-cheat-inject-features-and-investigate-programs/) | Linux, compiler |
 | [PLT and GOT - the key to code sharing and dynamic libraries](https://www.technovelty.org/linux/plt-and-got-the-key-to-code-sharing-and-dynamic-libraries.html) | Linux, compiler |
+| [The Bits Between the Bits: How We Get to main()](https://www.youtube.com/watch?v=dOfucXtyEsU&feature=youtu.be) | Linux, compiler |
 | [Memory Allocators 101 - Write a simple memory allocator](https://arjunsreedharan.org/post/148675821737/memory-allocators-101-write-a-simple-memory) | memory allocation |
 | [A Tale of Two Mallocs: On Android libc Allocators – Part 2 – jemalloc](https://blog.nsogroup.com/a-tale-of-two-mallocs-on-android-libc-allocators-part-2-jemalloc/) | memory allocation |
 | [Lock-Free Data Structures](http://www.drdobbs.com/lock-free-data-structures/184401865) | atomics, lock-free |
