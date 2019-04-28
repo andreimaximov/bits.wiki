@@ -6,6 +6,7 @@ A collection of videos and articles that I've found useful and interesting.
 - [Andrzej's C++ blog](https://akrzemi1.wordpress.com/)
 - [Concurrency Freaks](http://concurrencyfreaks.blogspot.com/)
 - [Preshing on Programming](https://preshing.com/)
+- [Many But Finite](https://manybutfinite.com/)
 
 | Link      | Tags |
 | ----------- | ----------- |
