@@ -46,6 +46,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [MESI](https://en.m.wikipedia.org/wiki/MESI_protocol) | cache coherence |
 | [CPU Cache Flushing Fallacy](https://mechanical-sympathy.blogspot.com/2013/02/cpu-cache-flushing-fallacy.html) | cache coherence |
 | [What every programmer should know about memory](https://lwn.net/Articles/250967/) | cache, memory, performance |
+| [On lists, cache, algorithms, and microarchitecture](https://pdziepak.github.io/2019/05/02/on-lists-cache-algorithms-and-microarchitecture/) | cache, memory, performance |
 | [Gallery of Processor Cache Effects](http://igoro.com/archive/gallery-of-processor-cache-effects/) | cache, memory, performance |
 | [Asynchronous I/O and event notification on linux](http://davmac.org/davpage/linux/async-io.html) | Linux, async IO |
 | [Tokio internals: Understanding Rust's asynchronous I/O framework from the bottom up](https://cafbit.com/post/tokio_internals/) | Rust, async IO |
