@@ -14,6 +14,8 @@ A collection of videos and articles that I've found useful and interesting.
 | [Brand & Nash, What Could Possibly Go Wrong?: A Tale of Expectations and Exceptions](https://www.youtube.com/watch?v=GC4cp4U2f2E) | C++, error handling |
 | [Herb Sutter, Leak-Freedom in C++... By Default](https://www.youtube.com/watch?v=JfmTagWcqoE) | C++, memory management |
 | [Stephen Dewhurst, Modern C++ Interfaces](https://www.youtube.com/watch?v=PFdWqa68LmA) | C++ |
+| [Notes on VTable ABI layout](https://ww2.ii.uj.edu.pl/~kapela/pn/cpp_vtable.html) | C++ |
+| [Coroutine Theory](https://lewissbaker.github.io/2017/09/25/coroutine-theory) | C++ |
 | [Greg Law, Debugging Linux C++](https://www.youtube.com/watch?v=V1t6faOKjuQ) | C++, debugging, Linux |
 | [C++11 threads, affinity and hyperthreading](https://eli.thegreenplace.net/2016/c11-threads-affinity-and-hyperthreading/) | C++, hyper-threading |
 | [Numbers Everyone Should Know](http://highscalability.com/numbers-everyone-should-know) | performance |
@@ -23,7 +25,6 @@ A collection of videos and articles that I've found useful and interesting.
 | [Chandler Carruth, Efficiency with Algorithms, Performance with Data Structures](https://www.youtube.com/watch?v=fHNmRkzxHWs) | C++, performance |
 | [Chandler Carruth, High Performance Code 201: Hybrid Data Structures](https://www.youtube.com/watch?v=vElZc6zSIXM) | C++, performance |
 | [Chandler Carruth, Going Nowhere Faster](https://www.youtube.com/watch?v=2EWejmkKlxs) | C++, performance |
-| [Notes on VTable ABI layout](https://ww2.ii.uj.edu.pl/~kapela/pn/cpp_vtable.html) | C++ |
 | [Dynamic linker tricks: Using LD_PRELOAD to cheat, inject features and investigate programs](https://rafalcieslak.wordpress.com/2013/04/02/dynamic-linker-tricks-using-ld_preload-to-cheat-inject-features-and-investigate-programs/) | Linux, compiler |
 | [PLT and GOT - the key to code sharing and dynamic libraries](https://www.technovelty.org/linux/plt-and-got-the-key-to-code-sharing-and-dynamic-libraries.html) | Linux, compiler |
 | [Matt Godbolt , The Bits Between the Bits: How We Get to main()](https://www.youtube.com/watch?v=dOfucXtyEsU&feature=youtu.be) | Linux, compiler |
