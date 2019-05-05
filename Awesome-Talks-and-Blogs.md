@@ -7,6 +7,7 @@ A collection of videos and articles that I've found useful and interesting.
 - [Concurrency Freaks](http://concurrencyfreaks.blogspot.com/)
 - [Preshing on Programming](https://preshing.com/)
 - [Many But Finite](https://manybutfinite.com/)
+- [Programming Talks](https://github.com/hellerve/programming-talks)
 
 | Link      | Tags |
 | ----------- | ----------- |
