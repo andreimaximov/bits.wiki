@@ -15,6 +15,7 @@ A collection of videos and articles that I've found useful and interesting.
 | ----------- | ----------- |
 | [Andrei Alexandrescu, Expect the Expected](https://www.youtube.com/watch?v=PH4WBuE1BHI) | C++, error handling |
 | [Brand & Nash, What Could Possibly Go Wrong?: A Tale of Expectations and Exceptions](https://www.youtube.com/watch?v=GC4cp4U2f2E) | C++, error handling |
+| [Jon Cohen, Ensuring Exception Safety Through Testing](https://www.youtube.com/watch?v=XPzHNSUnTc4) | C++, testing |
 | [Herb Sutter, Leak-Freedom in C++... By Default](https://www.youtube.com/watch?v=JfmTagWcqoE) | C++, memory management |
 | [Stephen Dewhurst, Modern C++ Interfaces](https://www.youtube.com/watch?v=PFdWqa68LmA) | C++ |
 | [Notes on VTable ABI layout](https://ww2.ii.uj.edu.pl/~kapela/pn/cpp_vtable.html) | C++ |
