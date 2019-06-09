@@ -32,6 +32,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Chandler Carruth, High Performance Code 201: Hybrid Data Structures](https://www.youtube.com/watch?v=vElZc6zSIXM) | C++, performance |
 | [Chandler Carruth, Going Nowhere Faster](https://www.youtube.com/watch?v=2EWejmkKlxs) | C++, performance |
 | [Carl Cook, Low Latency C++ for Fun and Profit](https://www.youtube.com/watch?v=BxfT9fiUsZ4) | C++, performance |
+| [Carl Cook, The Speed Game: Automated Trading Systems in C++](https://www.youtube.com/watch?v=ulOLGX3HNCI) | C++, performance |
 | [Dynamic linker tricks: Using LD_PRELOAD to cheat, inject features and investigate programs](https://rafalcieslak.wordpress.com/2013/04/02/dynamic-linker-tricks-using-ld_preload-to-cheat-inject-features-and-investigate-programs/) | Linux, compiler |
 | [PLT and GOT - the key to code sharing and dynamic libraries](https://www.technovelty.org/linux/plt-and-got-the-key-to-code-sharing-and-dynamic-libraries.html) | Linux, compiler |
 | [Matt Godbolt , The Bits Between the Bits: How We Get to main()](https://www.youtube.com/watch?v=dOfucXtyEsU&feature=youtu.be) | Linux, compiler |
