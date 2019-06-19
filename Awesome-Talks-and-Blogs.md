@@ -22,6 +22,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Arthur O'Dwyer, "dynamic_cast From Scratch"](https://www.youtube.com/watch?v=QzJL-8WbpuU) | C++ |
 | [Coroutine Theory](https://lewissbaker.github.io/2017/09/25/coroutine-theory) | C++ |
 | [Greg Law, Debugging Linux C++](https://www.youtube.com/watch?v=V1t6faOKjuQ) | C++, debugging, Linux |
+| [Greg Law, Give me 15 minutes and I'll change your view of GDB](https://www.youtube.com/watch?v=PorfLSr3DDI) | C++, debugging, Linux |
 | [Simon Brand, How C++ Debuggers Work](https://www.youtube.com/watch?v=0DDrseUomfU) | C++, debugging, Linux |
 | [C++11 threads, affinity and hyperthreading](https://eli.thegreenplace.net/2016/c11-threads-affinity-and-hyperthreading/) | C++, hyper-threading |
 | [Numbers Everyone Should Know](http://highscalability.com/numbers-everyone-should-know) | performance |
