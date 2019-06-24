@@ -1,4 +1,3 @@
-
 # Awesome Talks and Blogs
 
 A collection of videos and articles that I've found useful and interesting. 
@@ -19,6 +18,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Herb Sutter, Leak-Freedom in C++... By Default](https://www.youtube.com/watch?v=JfmTagWcqoE) | C++, memory management |
 | [Stephen Dewhurst, Modern C++ Interfaces](https://www.youtube.com/watch?v=PFdWqa68LmA) | C++ |
 | [Notes on VTable ABI layout](https://ww2.ii.uj.edu.pl/~kapela/pn/cpp_vtable.html) | C++ |
+| [C++ VTables](https://shaharmike.com/cpp/vtable-part1/) | C++ |
 | [Arthur O'Dwyer, "dynamic_cast From Scratch"](https://www.youtube.com/watch?v=QzJL-8WbpuU) | C++ |
 | [Coroutine Theory](https://lewissbaker.github.io/2017/09/25/coroutine-theory) | C++ |
 | [Greg Law, Debugging Linux C++](https://www.youtube.com/watch?v=V1t6faOKjuQ) | C++, debugging, Linux |
