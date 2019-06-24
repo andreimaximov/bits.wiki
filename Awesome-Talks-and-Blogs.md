@@ -66,6 +66,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Queueing in the Linux Network Stack](https://www.coverfire.com/articles/queueing-in-the-linux-network-stack/) | Linux, networking |
 | [How SKB Socket Accounting Works](http://vger.kernel.org/~davem/skb_sk.html) | Linux, networking |
 | [Scaling in the Linux Networking Stack](https://www.kernel.org/doc/Documentation/networking/scaling.txt) | Linux, networking |
+| [How to receive a million packets per second](https://blog.cloudflare.com/how-to-receive-a-million-packets/) | Linux, networking |
 | [Strong Consistency Models](https://aphyr.com/posts/313-strong-consistency-models) | consistency, distributed systems |
 | [Consistency Models](https://jepsen.io/consistency) | consistency, distributed systems |
 | [How to Write a (Lisp) Interpreter (in Python)](https://norvig.com/lispy.html) | programming languages |
