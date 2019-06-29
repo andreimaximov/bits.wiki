@@ -68,6 +68,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [Scaling in the Linux Networking Stack](https://www.kernel.org/doc/Documentation/networking/scaling.txt) | Linux, networking |
 | [How to receive a million packets per second](https://blog.cloudflare.com/how-to-receive-a-million-packets/) | Linux, networking |
 | [Boost UDP Transaction Performance](https://events.static.linuxfound.org/sites/events/files/slides/LinuxConJapan2016_makita_160712.pdf) | Linux, networking |
+| [Linux TCP](https://pdfs.semanticscholar.org/60b1/40f7c16cf5e2d3b4b82fc81a3286512597fc.pdf) | Linux, networking |
 | [Strong Consistency Models](https://aphyr.com/posts/313-strong-consistency-models) | consistency, distributed systems |
 | [Consistency Models](https://jepsen.io/consistency) | consistency, distributed systems |
 | [How to Write a (Lisp) Interpreter (in Python)](https://norvig.com/lispy.html) | programming languages |
