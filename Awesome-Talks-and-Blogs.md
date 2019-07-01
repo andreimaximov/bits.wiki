@@ -9,6 +9,7 @@ A collection of videos and articles that I've found useful and interesting.
 - [Programming Talks](https://github.com/hellerve/programming-talks)
 - [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability)
 - [Abseil C++ Tips](https://abseil.io/tips/)
+- [A Distributed Systems Reading List](http://dancres.github.io/Pages/)
 
 | Link      | Tags |
 | ----------- | ----------- |
