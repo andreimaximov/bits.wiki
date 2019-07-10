@@ -22,6 +22,7 @@ A collection of videos and articles that I've found useful and interesting.
 | [C++ VTables](https://shaharmike.com/cpp/vtable-part1/) | C++ |
 | [Arthur O'Dwyer, "dynamic_cast From Scratch"](https://www.youtube.com/watch?v=QzJL-8WbpuU) | C++ |
 | [Coroutine Theory](https://lewissbaker.github.io/2017/09/25/coroutine-theory) | C++ |
+| [Value Categories in C++ 17(https://medium.com/@barryrevzin/value-categories-in-c-17-f56ae54bccbe) | C++ |
 | [Greg Law, Debugging Linux C++](https://www.youtube.com/watch?v=V1t6faOKjuQ) | C++, debugging, Linux |
 | [Greg Law, Give me 15 minutes and I'll change your view of GDB](https://www.youtube.com/watch?v=PorfLSr3DDI) | C++, debugging, Linux |
 | [Simon Brand, How C++ Debuggers Work](https://www.youtube.com/watch?v=0DDrseUomfU) | C++, debugging, Linux |
