@@ -42,7 +42,9 @@ A collection of videos and articles that I've found useful and interesting.
 | [How The Kernel Manages Your Memory](https://manybutfinite.com/post/how-the-kernel-manages-your-memory/) | Linux, kernel |
 | [Page Cache, the Affair Between Memory and Files](https://manybutfinite.com/post/page-cache-the-affair-between-memory-and-files/) | Linux, kernel |
 | [Python, Linkers, and Virtual Memory](https://www.youtube.com/watch?v=twQKAoq2OPE) | Linux, kernel |
-| [Memory Allocators 101 - Write a simple memory allocator](https://arjunsreedharan.org/post/148675821737/memory-allocators-101-write-a-simple-memory) | memory allocation |
+| [Demystifying Unix Domain Sockets](http://www.techdeviancy.com/uds.html) | Linux, kernel |
+| [Memory Allocators 101 - Write a simple memory allocator]
+(https://arjunsreedharan.org/post/148675821737/memory-allocators-101-write-a-simple-memory) | memory allocation |
 | [A Tale of Two Mallocs: On Android libc Allocators – Part 2 – jemalloc](https://blog.nsogroup.com/a-tale-of-two-mallocs-on-android-libc-allocators-part-2-jemalloc/) | memory allocation |
 | [Lock-Free Data Structures](http://www.drdobbs.com/lock-free-data-structures/184401865) | atomics, lock-free |
 | [Lock-Free Data Structures With Hazard Pointers](http://www.drdobbs.com/lock-free-data-structures-with-hazard-po/184401890) | atomics, lock-free |
