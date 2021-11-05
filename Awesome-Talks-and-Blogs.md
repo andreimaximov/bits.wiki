@@ -77,4 +77,5 @@ A collection of videos and articles that I've found useful and interesting.
 | [Linux TCP](https://pdfs.semanticscholar.org/60b1/40f7c16cf5e2d3b4b82fc81a3286512597fc.pdf) | Linux, networking |
 | [Strong Consistency Models](https://aphyr.com/posts/313-strong-consistency-models) | consistency, distributed systems |
 | [Consistency Models](https://jepsen.io/consistency) | consistency, distributed systems |
+| [Paxos Made Moderately Complex](https://paxos.systems) | concensus, distributed systems |
 | [How to Write a (Lisp) Interpreter (in Python)](https://norvig.com/lispy.html) | programming languages |
